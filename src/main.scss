@@ -30,6 +30,26 @@ body {
   border-radius: 7px;
   outline: none;
   position: relative;
+  // a finger on the board plays, so the page must not scroll or zoom under it
+  touch-action: none;
+  user-select: none;
+}
+
+// the board is 450 pixels wide, which is more than most phones have
+@media (max-width: 469px) {
+  #root {
+    zoom: 0.86;
+  }
+}
+@media (max-width: 402px) {
+  #root {
+    zoom: 0.76;
+  }
+}
+@media (max-width: 357px) {
+  #root {
+    zoom: 0.67;
+  }
 }
 
 .board .cell,
